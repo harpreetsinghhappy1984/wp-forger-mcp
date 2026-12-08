@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mralaminahamed/wpforge-mcp",
+  "title": "WPForge MCP",
+  "description": "Build, audit, release and ship WordPress plugins: 19 expert playbooks, security/i18n/readme analyzers, version-sync releases and WP.org pre-flight.",
+  "version": "1.0.0",
+  "repository": { "url": "https://github.com/mralaminahamed/wpforge-mcp", "source": "github" },
+  "websiteUrl": "https://github.com/mralaminahamed/wpforge-mcp",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "wpforge-mcp",
+      "version": "1.0.0",
+      "transport": { "type": "stdio" }
+    }
+  ]
+}

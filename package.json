@@ -1,0 +1,65 @@
+{
+  "name": "wpforge-mcp",
+  "version": "1.0.0",
+  "description": "Build, audit, release and ship WordPress plugins from any AI agent. Expert playbooks + static analysis + release automation as an MCP server.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc && chmod +x dist/index.js",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "test": "node --test test/*.test.mjs",
+    "inspect": "npx @modelcontextprotocol/inspector node dist/index.js",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "wordpress",
+    "wordpress-plugin",
+    "woocommerce",
+    "plugin-audit",
+    "security",
+    "phpcs",
+    "wpcs",
+    "i18n",
+    "wp-org",
+    "claude",
+    "cursor",
+    "ai-agent"
+  ],
+  "author": "Al Amin Ahamed <mrabir.ahamed@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  },
+  "type": "module",
+  "bin": {
+    "wpforge-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "knowledge",
+    "brand.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "homepage": "https://github.com/mralaminahamed/wpforge-mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mralaminahamed/wpforge-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mralaminahamed/wpforge-mcp/issues"
+  },
+  "mcpName": "io.github.mralaminahamed/wpforge-mcp"
+}
